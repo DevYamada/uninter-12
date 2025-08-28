@@ -1,16 +1,123 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="pt-BR">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width">
-  <title>replit</title>
-  <link href="style.css" rel="stylesheet" type="text/css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width= , initial-scale=1.0">
+    <title>Uninter</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-  Hello world
-  <script src="script.js"></script>
-</body>
+    <div class="links">
+        <a href="#sobre-mim">Sobre mim</a>
+        <a href="#form-idio">Formação e Idiomas</a>
+        <a href="#portfolio">Portfólio</a>
+        <a href="#contato">Contato</a>
+    </div>
+    <div class="main-infos">
+        <div class="infos sobre-mim" id="sobre-mim">
+        <h1>Sobre mim</h1>
+        <p>Sou um estudante apixonado pelo universo do desenvolvimento de software, sempre em busca de expandir meus conhecimentos e
+            aprimorar minhas habilidades. Tenho conhecimento em Python, JavaScript, React, HTML, CSS e Bootstrap, o que me permite criar soluções
+            simples e funcionais para desafios reais.
+            <br><br>
+            Destaco-me pela capacidade de aprender rapidamente, aliada a um raciocinio analítico aguçado que me permite resolver problemas de forma
+            criativa e inovadora. Minha inteligência e visão crítica me impulsionam a explorar novas ideias e absorver tendências do mercado, sempre
+            com foco na excelência e na evolução contínua. Prezo pela comunicação clara e pelo trabalho colaborativo, fundamentais para transformar ideias
+            em projetos de sucesso.
+            <br><br>
+            Estou em constante evolução, integrando estudos acadêmicos com aprendizados autodidatas, e busco oportunidades que me permitam aplicar
+            esse conhecimento, contribuindo para o desenvolvimento de projetos e para o crescimento da equipe.
+        </p>
+    </div>
+        <div class="infos form-idio" id="form-idio">
+        <h1>Formação e Idiomas</h1>
+        <p>
+            <ul>
+                <li>Ensino Médio Completo</li>
+                <li>Bacharelado em Engenharia de Software (em curso)</li>
+                <li>Inglês Avançado</li>
+                <li>Português Nativo</li>
+                <li>Italiano Iniciante</li>
+            </ul>
+        </p>
+    </div>
+        <div class="infos portfolio" id="portfolio">
+        <h1>Portfolio</h1>
+            <div class="hab">
+                <h3>Habilidades</h3>
+                <ul>
+                    <li>Back-end: NodeJS, express</li>
+                    <li>Front-end: ReactJS, JS, HTML5, CSS3 e Bootstrap</li>
+                    <li>Banco de Dados: SQL</li>
+                    <li>Edição de Vídeos e Photoshop</li>
+                    <li>Midias Sociais</li>
+                    <li>Metodologias Ágeis</li>
+                    <li>Tecnologia da Informação</li>
+                </ul>
+                <h3>Experiência</h3>
+                <ul>
+                    <li>Estágiario Financeiro - Aristeu Pires (4 meses)</li>
+                    <li>Estágio de TI como Monitor de TI - Prefeitura Municipal de Gramado (6 meses)</li>
+                    <li>Produtor Freelancer - RecordarFotosEstudio (2 meses)</li>
+                </ul>
+            </div>
+            <div class="main-projetos">
+                <h3>Projetos</h3>
+                <div>
+                    <a href="https://spendmoney.netlify.app">SpendMoney</a>
+                    <p>Um site em que você tem uma quantia em dinheiro e pode utilizar com diversos itens.</p>
+                    <ul>
+                        <h4>Tecnologias Utilizadas</h4>
+                        <li>ReactJS, CSS3, Bootstrap e HTML5</li>    
+                    </ul>
+                </div>
+                <div>
+                    <br><br><br>
+                    <a href="flapassaro.netlify.app">Flapassaro</a>
+                    <p>Um jogo feito como cópia de FlapBird</p>
+                    <ul>
+                        <h4>Tecnologias Utilizadas</h4>
+                        <li>Javascript, CSS3 e HTML5</li>
+                    </ul>
+                </div>
+                <div>
+                    <br><br><br>
+                    <a href="typeguy.netlify.app">Typeguy</a>
+                    <p>Um site para ver a velocidade de digitação, com frases sendo geradas.</p>
+                    <ul>
+                        <h4>Tecnologias Utilizadas</h4>
+                        <li>Javascript, CSS3 e HTML5</li>
+                    </ul>
+                </div>
+                <div>
+                    <br><br><br>
+                    <a href="pixel-loja.netlify.app">Pixel</a>
+                    <p>Uma loja virtual (e-commerce) com produtos, carrinho e criação de contas.</p>
+                    <ul>
+                        <h4>Tecnologias Utilizadas</h4>
+                        <li>ReactJS, NodeJS, HTML5, SQL, CSS3 e Bootstrap</li>
+                    </ul>
+                </div>
 
+
+            </div>
+    </div>
+    <div class="infos contato" id="contato">
+        <h1>Contato</h1>
+        <form action="">
+            <div class="form">
+                <label for="nome">Seu nome</label>
+                <input type="text" name="nome" id="nome" placeholder="Seu nome">
+                <label for="email">Seu email</label>
+                <input type="text" name="email" id="email" placeholder="email@gmail.com">
+                <label for="mensagem">Sua mensagem</label>
+                <textarea name="mensagem" id="mensagem" cols="30" rows="10" placeholder="Digite aqui"></textarea>
+            </div>
+            <input type="button" value="Enviar">
+
+        </form>    
+    </div>
+    </div>
+
+</body>
 </html>
